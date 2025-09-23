@@ -1,3 +1,5 @@
+import React from "react";
+import ReactDOM from "react-dom/client";
 //Creating an Element using React provided by react.development.js
 /**
  * First parameter is the elemnt to be created
@@ -35,26 +37,26 @@ rootElement.render(heading);
 
 const nestedElement = React.createElement(
   "div",
-  { id: "parent" },
+  { id: "parent" ,key: 0},
 
   //CHILDRENS
   [
     React.createElement(
       "div",
-      { id: "child" },
+      { id: "child" , key:1},
       //CHILDREN
       [
-        React.createElement("h1", {}, "I am an H1 Tag"),
-        React.createElement("h2", {}, "I am an h2 Tag"),
+        React.createElement("h1", {key:2}, "I am an H1 Tag"),
+        React.createElement("h2", {key:3}, "I am an h2 Tag"),
       ]
     ),
     React.createElement(
       "div",
-      { id: "child2" },
+      { id: "child2", key: "child2" },
       //CHILDREN
       [
-        React.createElement("h1", {}, "I am an H1 Tag"),
-        React.createElement("h2", {}, "I am an h2 Tag"),
+        React.createElement("h1", {key:"h1"}, "I am an H1 Tag"),
+        React.createElement("h2", {key: "h2"}, "I am an h2 Tag"),
       ]
     ),
   ]
