@@ -24,4 +24,22 @@
 - will result in creating of package.json
 - install the builders and react dependencies
 - remove the react CDN script tags to use from dependencies
-- To Host the app use npm (package executer) source.html (Like In Angular index.html (Entry Point)) 
+- To Host the app use npm (package executer) source.html (Like In Angular index.html (Entry Point))
+
+# Swiggy HLD
+
+/**
+ * Header
+ *  - Logo
+ *  - Nav Items
+ * Body
+ *  - Search Bar
+ *  - Restaurant Container
+ *    - Restaurant Card
+ *      -Image
+ *      - Name of Res, Star Rating, Cuisines, delivery time, etc
+ * Footer
+ *  -Disclaimer
+ *  -copyright
+ *  -Social media
+ */
